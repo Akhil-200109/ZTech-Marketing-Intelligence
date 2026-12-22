@@ -36,3 +36,15 @@ leads and cost per qualified lead after launch.
 ## Limitations
 Public ad-library data does not establish actual
 competitor conversions or campaign profitability.
+
+## Executive Overview
+![Executive Overview](screenshots/01_Executive_Overview.png)
+
+## Service Analysis
+![Service Analysis](screenshots/02_Service_Analysis.png)
+
+## Industry Analysis
+![Industry Analysis](screenshots/03_Industry_Analysis.png)
+
+## Campaign Recommendations
+![Campaign Recommendations](screenshots/04_Campaign_Recommendations.png)
